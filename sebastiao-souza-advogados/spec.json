@@ -1,0 +1,144 @@
+{
+  "slug": "sebastiao-souza-advogados",
+  "nome": "Sebastião & Souza Advogados",
+  "nome_curto": "Sebastião & Souza",
+  "marca_sub": "advogados",
+  "bairro": "Méier",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Rua Frederico Méier, 11, sala 301 · Méier · Rio de Janeiro · RJ",
+  "endereco_curto": "R. Frederico Méier, 11 · Méier",
+  "endereco_ld": {
+    "rua": "Rua Frederico Méier, 11, sala 301",
+    "cep": ""
+  },
+  "whats": "5521990556997",
+  "whats_exib": "(21) 99055-6997",
+  "nota": "5,0",
+  "avaliacoes": 115,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Sebastião+&+Souza+Advogados+Méier",
+  "modelo": "dossie",
+  "variante": 2,
+  "schema": "LegalService",
+  "title": "Sebastião & Souza Advogados · Advocacia no Méier, Rio de Janeiro",
+  "description": "Escritório de advocacia no Méier (RJ): consumidor, cível e juizado especial. Nota 5,0 no Google com 115 avaliações. Fale pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Escritório de advocacia · Méier · RJ",
+    "titulo": "Seu problema jurídico<br><span class=\"leve\">resolvido com rapidez.</span>",
+    "sub": "Atendimento direto com o advogado, explicação clara do caso e acompanhamento de cada etapa do processo.",
+    "img": "hero",
+    "alt": "Advogado de terno escrevendo em documento",
+    "cta": "Falar com o advogado"
+  },
+  "marquee": [
+    "Direito do consumidor",
+    "Cível",
+    "Juizado especial",
+    "Méier",
+    "Rapidez",
+    "Confiança"
+  ],
+  "servicos": [
+    {
+      "nome": "Direito do consumidor",
+      "desc": "Cobranças indevidas, produtos com defeito, voos e serviços não prestados."
+    },
+    {
+      "nome": "Direito cível",
+      "desc": "Contratos, indenizações e conflitos do dia a dia."
+    },
+    {
+      "nome": "Juizado especial",
+      "desc": "Causas menores resolvidas com agilidade."
+    },
+    {
+      "nome": "Consultoria",
+      "desc": "Orientação antes de assinar, cobrar ou processar."
+    }
+  ],
+  "direitos_titulo": "Talvez você tenha <span class=\"leve\">direito e não saiba.</span>",
+  "direitos_sub": "Situações comuns que chegam ao escritório. Cada caso é avaliado individualmente.",
+  "direitos": [
+    [
+      "Cobraram algo que você não contratou?",
+      "Cobrança indevida pode gerar devolução em dobro e, em alguns casos, indenização."
+    ],
+    [
+      "Voo cancelado ou atrasado?",
+      "A companhia tem deveres de assistência e reembolso. Vale analisar o seu caso."
+    ],
+    [
+      "Nome negativado sem dívida?",
+      "Negativação indevida pode ser contestada e gerar reparação."
+    ]
+  ],
+  "passos": [
+    {
+      "t": "Conversa inicial",
+      "d": "Você conta o caso pelo WhatsApp ou no escritório."
+    },
+    {
+      "t": "Análise",
+      "d": "O advogado diz com clareza se há caminho e quais são os riscos."
+    },
+    {
+      "t": "Ação",
+      "d": "Documentos reunidos e a ação proposta, com você informado."
+    },
+    {
+      "t": "Acompanhamento",
+      "d": "Atualizações de cada etapa até a solução."
+    }
+  ],
+  "sobre_titulo": "Engajados com <span class=\"leve\">cada cliente.</span>",
+  "manifesto": "As avaliações falam de um escritório engajado, que tira todas as dúvidas, dá segurança para seguir e resolve com rapidez e eficiência.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "115",
+      "Avaliações"
+    ],
+    [
+      "Méier",
+      "R. Frederico Méier, 11, sala 301"
+    ]
+  ],
+  "depoimentos": [
+    "Clientes contam que o Dr. Caio tirou todas as dúvidas e deu segurança para resolver o problema.",
+    "Rapidez e eficiência aparecem em muitas avaliações.",
+    "Há quem já tenha contratado o escritório em várias áreas: consumidor, cível e juizado."
+  ],
+  "faq": [
+    [
+      "Onde fica o escritório?",
+      "Na Rua Frederico Méier, 11, sala 301, no Méier, Rio de Janeiro."
+    ],
+    [
+      "A primeira conversa é pelo WhatsApp?",
+      "Sim, pelo (21) 99055-6997. Depois, se precisar, marcamos no escritório."
+    ],
+    [
+      "Quanto custa?",
+      "Os honorários dependem do caso e são combinados antes, por escrito."
+    ]
+  ],
+  "cta_final": "Conte o seu caso. <span class=\"leve\">A gente orienta.</span>",
+  "registro": "OAB/RJ (a confirmar)",
+  "registro_rot": "Inscrição",
+  "fotos": {
+    "hero": "1787532378729-fe4241197405"
+  },
+  "cores": {
+    "fundo": "#F5EFEA",
+    "fundo2": "#EADDD3",
+    "tinta": "#2A1216",
+    "acento": "#9E3B34",
+    "acento2": "#E9B7A7",
+    "escuro": "#2A1216",
+    "sobre": "#F5EFEA"
+  },
+  "wa_texto": "Olá! Vi o site da Sebastião & Souza e gostaria de agendar."
+}

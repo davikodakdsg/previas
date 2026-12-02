@@ -1,0 +1,155 @@
+{
+  "slug": "elaine-navas-advocacia",
+  "nome": "Elaine Navas Advocacia",
+  "nome_curto": "Elaine Navas",
+  "marca_sub": "advocacia",
+  "bairro": "Tatuapé",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Henrique Sertório, 205 · Tatuapé · São Paulo · SP",
+  "endereco_curto": "R. Henrique Sertório, 205 · Tatuapé",
+  "endereco_ld": {
+    "rua": "Rua Henrique Sertório, 205",
+    "cep": "03066-065"
+  },
+  "whats": "5511993192067",
+  "whats_exib": "(11) 99319-2067",
+  "nota": "5,0",
+  "avaliacoes": 81,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Elaine+Navas+Advocacia+Tatuapé",
+  "modelo": "bento",
+  "variante": 2,
+  "schema": "LegalService",
+  "title": "Elaine Navas · Advogada Trabalhista no Tatuapé, São Paulo",
+  "description": "Advocacia trabalhista no Tatuapé, zona leste de SP: dedicação, transparência e repasses em dia. Nota 5,0 no Google com 81 avaliações. Fale pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Advogada trabalhista · Tatuapé",
+    "titulo": "Seus direitos,<br><span class=\"leve\">com dedicação.</span>",
+    "sub": "Atendimento humano, explicação clara de cada etapa do processo e compromisso com quem confiou o caso.",
+    "img": "hero",
+    "alt": "Advogada trabalhando no notebook",
+    "cta": "Falar com a Dra. Elaine"
+  },
+  "marquee": [
+    "Direito trabalhista",
+    "Rescisão",
+    "Horas extras",
+    "Tatuapé",
+    "Transparência",
+    "Dedicação"
+  ],
+  "servicos_titulo": "Onde a Dra. Elaine <span class=\"leve\">pode ajudar.</span>",
+  "servicos_sub": "Áreas sugeridas para a prévia, a confirmar com o escritório.",
+  "servicos_nav": "Atuação",
+  "servicos": [
+    {
+      "cat": "Trabalhista",
+      "nome": "Rescisão e verbas",
+      "desc": "Conferência de rescisão, FGTS, multa e férias.",
+      "img": "s1",
+      "alt": "Assinatura de contrato"
+    },
+    {
+      "cat": "Trabalhista",
+      "nome": "Horas extras",
+      "desc": "Jornada, intervalos e adicional que não foram pagos.",
+      "img": "s2",
+      "alt": "Livros jurídicos na prateleira"
+    },
+    {
+      "cat": "Trabalhista",
+      "nome": "Vínculo e registro",
+      "desc": "Trabalho sem carteira assinada e reconhecimento de vínculo.",
+      "img": "s3",
+      "alt": "Reunião em escritório"
+    },
+    {
+      "cat": "Consultoria",
+      "nome": "Orientação antes de assinar",
+      "desc": "Acordos e pedidos de demissão revisados antes da assinatura.",
+      "img": "s4",
+      "alt": "Corredor de escritório com portas de madeira"
+    }
+  ],
+  "passos": [
+    {
+      "t": "Primeiro contato",
+      "d": "Você conta o que aconteceu pelo WhatsApp."
+    },
+    {
+      "t": "Análise dos documentos",
+      "d": "Holerites, contrato e rescisão conferidos com cuidado."
+    },
+    {
+      "t": "Processo",
+      "d": "Cada etapa explicada, sem juridiquês."
+    },
+    {
+      "t": "Repasse",
+      "d": "Valores repassados em dia, como contam as avaliações."
+    }
+  ],
+  "manifesto": "As avaliações falam de uma advogada comprometida com a causa, humana, honesta e pontual com os repasses. Gente que está com ela há mais de um ano segue recomendando.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "81",
+      "Avaliações"
+    ],
+    [
+      "Tatuapé",
+      "R. Henrique Sertório, 205"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Sala de reuniões do escritório"
+    }
+  ],
+  "depoimentos": [
+    "Clientes destacam o compromisso da Dra. Elaine com a causa e a pontualidade nos repasses.",
+    "Dedicação, honestidade e conhecimento aparecem em muitas avaliações.",
+    "Há clientes com processos há mais de um ano que seguem satisfeitos com o acompanhamento."
+  ],
+  "faq": [
+    [
+      "Onde fica o escritório?",
+      "Na Rua Henrique Sertório, 205, no Tatuapé, zona leste de São Paulo."
+    ],
+    [
+      "Posso mandar meus documentos pelo WhatsApp?",
+      "Sim, pelo (11) 99319-2067. A Dra. Elaine analisa e retorna."
+    ],
+    [
+      "Quanto custa?",
+      "Os honorários são combinados antes, por escrito, conforme o caso."
+    ]
+  ],
+  "cta_final": "Conte o que <span class=\"leve\">aconteceu.</span>",
+  "registro": "OAB/SP (a confirmar)",
+  "registro_rot": "Inscrição",
+  "tile_rot": "Compromisso",
+  "tile_txt": "Repasses em dia e processo explicado.",
+  "fotos": {
+    "hero": "1749648329134-75ed14f7dae5",
+    "s1": "1758518731462-d091b0b4ed0d",
+    "s2": "1505664194779-8beaceb93744",
+    "s3": "1568992687947-868a62a9f521",
+    "s4": "1497366754035-f200968a6e72",
+    "g1": "1755551636128-2385f552d7ec"
+  },
+  "cores": {
+    "fundo": "#F2EFE9",
+    "fundo2": "#E4DED3",
+    "tinta": "#0F1B2D",
+    "acento": "#A8742E",
+    "acento2": "#E2B877",
+    "escuro": "#0F1B2D",
+    "sobre": "#F2EFE9"
+  },
+  "wa_texto": "Olá! Vi o site da Elaine Navas e gostaria de agendar."
+}

@@ -1,0 +1,153 @@
+{
+  "slug": "fisio-saude-total-tijuca",
+  "nome": "Clínica Fisio Saúde Total",
+  "nome_curto": "Fisio Saúde Total",
+  "marca_sub": "fisioterapia e acupuntura",
+  "bairro": "Tijuca",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Rua Conde de Bonfim, 120, sala 617 · Tijuca · Rio de Janeiro · RJ",
+  "endereco_curto": "R. Conde de Bonfim, 120 · Tijuca",
+  "endereco_ld": {
+    "rua": "Rua Conde de Bonfim, 120, sala 617",
+    "cep": ""
+  },
+  "whats": "5521996056654",
+  "whats_exib": "(21) 99605-6654",
+  "nota": "5,0",
+  "avaliacoes": 196,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Clínica+Fisio+Saúde+Total+Acupuntura+Tijuca",
+  "modelo": "coluna",
+  "variante": 1,
+  "schema": "Physiotherapy",
+  "title": "Fisio Saúde Total · Fisioterapia e Acupuntura na Tijuca, Rio de Janeiro",
+  "description": "Fisioterapia ortopédica e acupuntura na Tijuca (RJ), com a Dra. Deise. Nota 5,0 no Google com 196 avaliações. Agende sua avaliação pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Fisioterapia e acupuntura · Tijuca",
+    "titulo": "Volte a se mexer<br><span class=\"leve\">sem dor.</span>",
+    "sub": "Tratamento explicado do início ao fim, com evolução que você sente sessão a sessão.",
+    "img": "hero",
+    "alt": "Fisioterapeuta examinando a perna do paciente",
+    "cta": "Agendar avaliação"
+  },
+  "marquee": [
+    "Fisioterapia",
+    "Acupuntura",
+    "Ombro",
+    "Coluna",
+    "Tijuca",
+    "Evolução"
+  ],
+  "servicos_titulo": "Cada dor tem <span class=\"leve\">um plano.</span>",
+  "servicos_sub": "Tratamentos sugeridos para a prévia, a confirmar com a clínica.",
+  "servicos": [
+    {
+      "nome": "Fisioterapia ortopédica",
+      "desc": "Ombro, joelho, coluna e recuperação de lesões, com plano por etapas.",
+      "img": "s1",
+      "alt": "Fisioterapeuta orientando exercício"
+    },
+    {
+      "nome": "Acupuntura",
+      "desc": "Alívio de dores e tensões, sozinha ou junto da fisioterapia.",
+      "img": "s2",
+      "alt": "Mãos do fisioterapeuta em atendimento"
+    },
+    {
+      "nome": "Dor na coluna",
+      "desc": "Lombar e cervical tratadas com terapia manual e exercícios.",
+      "img": "s3",
+      "alt": "Mão apoiada na lombar do paciente"
+    },
+    {
+      "nome": "Reabilitação pós-cirurgia",
+      "desc": "Volta segura às atividades, no tempo certo.",
+      "img": "s4",
+      "alt": "Liberação miofascial"
+    }
+  ],
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "196",
+      "Avaliações"
+    ],
+    [
+      "10",
+      "Elogios à competência"
+    ],
+    [
+      "Tijuca",
+      "R. Conde de Bonfim, 120"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Massagem terapêutica no ombro"
+    },
+    {
+      "img": "g2",
+      "alt": "Terapeuta usando aparelho de ultrassom"
+    }
+  ],
+  "passos": [
+    {
+      "t": "Avaliação",
+      "d": "A Dra. explica o que está acontecendo e como será o tratamento."
+    },
+    {
+      "t": "Plano de sessões",
+      "d": "Técnicas e frequência definidas para a sua dor."
+    },
+    {
+      "t": "Evolução",
+      "d": "Você acompanha a melhora e recebe exercícios para casa."
+    }
+  ],
+  "manifesto": "Quem trata aqui fala de um ambiente acolhedor, uma doutora competente e atenciosa e de recuperações que pareciam difíceis, como a de um ombro que prejudicava a rotina.",
+  "depoimentos": [
+    "Pacientes contam que a Dra. Deise explicou cada etapa do tratamento antes de começar.",
+    "Há relatos de recuperação de ombro depois de muito tempo com dor.",
+    "Ambiente, atenção e competência são os elogios mais frequentes."
+  ],
+  "faq": [
+    [
+      "Onde fica a clínica?",
+      "Na Rua Conde de Bonfim, 120, sala 617, na Tijuca, Rio de Janeiro."
+    ],
+    [
+      "Preciso de pedido médico?",
+      "Para começar, não necessariamente. Traga exames se tiver. Confirme pelo WhatsApp."
+    ],
+    [
+      "Atende plano de saúde?",
+      "A confirmar com a clínica."
+    ]
+  ],
+  "cta_final": "Agende sua <span class=\"leve\">avaliação.</span>",
+  "registro": "CREFITO-2 (a confirmar)",
+  "registro_rot": "Responsável técnica",
+  "fotos": {
+    "hero": "1649751361457-01d3a696c7e6",
+    "s1": "1645005513751-e22717a66ae6",
+    "s2": "1648638810948-f3bf2cccdde9",
+    "s3": "1758063800058-473d9071937a",
+    "s4": "1540205895360-4ad4cffb3aa8",
+    "g1": "1645005512968-0c1fe99f0093",
+    "g2": "1772122028843-9139d23af4fb"
+  },
+  "cores": {
+    "fundo": "#F1F6F4",
+    "fundo2": "#DFEDE7",
+    "tinta": "#10261E",
+    "acento": "#1E8A64",
+    "acento2": "#AEE3CD",
+    "escuro": "#10261E",
+    "sobre": "#F1F6F4"
+  },
+  "wa_texto": "Olá! Vi o site da Fisio Saúde Total e gostaria de agendar."
+}

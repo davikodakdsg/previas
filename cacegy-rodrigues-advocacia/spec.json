@@ -1,0 +1,144 @@
+{
+  "slug": "cacegy-rodrigues-advocacia",
+  "nome": "Dr. Cacegy Rodrigues Advocacia",
+  "nome_curto": "Cacegy Rodrigues",
+  "marca_sub": "advocacia",
+  "bairro": "Méier",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Rua Lucídio Lago, 96, sala 412 · Méier · Rio de Janeiro · RJ",
+  "endereco_curto": "R. Lucídio Lago, 96 · Méier",
+  "endereco_ld": {
+    "rua": "Rua Lucídio Lago, 96, sala 412",
+    "cep": "20780-020"
+  },
+  "whats": "5521964753189",
+  "whats_exib": "(21) 96475-3189",
+  "nota": "5,0",
+  "avaliacoes": 126,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dr.+Cacegy+Rodrigues+Advogado+Méier",
+  "modelo": "dossie",
+  "variante": 1,
+  "schema": "LegalService",
+  "title": "Dr. Cacegy Rodrigues · Advogado no Méier, Rio de Janeiro",
+  "description": "Escritório de advocacia no Méier (RJ), com atendimento transparente e direto com o advogado. Nota 5,0 no Google com 126 avaliações. Fale pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Advogado · Méier · Rio de Janeiro",
+    "titulo": "Transparência<br><span class=\"leve\">do início ao fim.</span>",
+    "sub": "Você sabe em que pé está o seu processo, o que esperar e qual o próximo passo. Sem juridiquês.",
+    "img": "hero",
+    "alt": "Advogado atendendo cliente no escritório",
+    "cta": "Falar com o Dr. Cacegy"
+  },
+  "marquee": [
+    "Credibilidade",
+    "Transparência",
+    "Cível",
+    "Méier",
+    "Família",
+    "Consumidor"
+  ],
+  "servicos": [
+    {
+      "nome": "Cível",
+      "desc": "Contratos, cobranças, indenizações e acidentes."
+    },
+    {
+      "nome": "Família",
+      "desc": "Divórcio, guarda e pensão, com cuidado e sigilo."
+    },
+    {
+      "nome": "Consumidor",
+      "desc": "Cobranças indevidas, negativação e serviços mal prestados."
+    },
+    {
+      "nome": "Trabalhista",
+      "desc": "Verbas rescisórias, horas extras e acordos."
+    }
+  ],
+  "direitos_titulo": "Antes de desistir, <span class=\"leve\">pergunte.</span>",
+  "direitos_sub": "Áreas de atuação a confirmar com o escritório. Cada caso é analisado com honestidade.",
+  "direitos": [
+    [
+      "Sofreu um acidente de trânsito?",
+      "Danos ao veículo e lucros cessantes podem ser cobrados de quem causou."
+    ],
+    [
+      "Seu acordo de pensão não é cumprido?",
+      "Existem medidas para cobrar valores em atraso."
+    ],
+    [
+      "Recebeu cobrança abusiva?",
+      "Juros e taxas fora do contrato podem ser contestados."
+    ]
+  ],
+  "passos": [
+    {
+      "t": "Primeiro contato",
+      "d": "Conte o caso pelo WhatsApp, com calma."
+    },
+    {
+      "t": "Diagnóstico sincero",
+      "d": "Você ouve as chances reais, sem promessa."
+    },
+    {
+      "t": "Estratégia",
+      "d": "Documentos, prazos e caminho definidos juntos."
+    },
+    {
+      "t": "Atualizações",
+      "d": "Notícias do processo sem precisar cobrar."
+    }
+  ],
+  "sobre_titulo": "Competência com <span class=\"leve\">os pés no chão.</span>",
+  "manifesto": "As avaliações descrevem o Dr. Cacegy como competente, perspicaz, sincero e interessado na causa. Credibilidade e transparência são as palavras que mais se repetem.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "126",
+      "Avaliações"
+    ],
+    [
+      "Méier",
+      "R. Lucídio Lago, 96, sala 412"
+    ]
+  ],
+  "depoimentos": [
+    "Clientes descrevem o Dr. Cacegy como competente, perspicaz e realmente interessado na causa.",
+    "Transparência e sinceridade sobre as chances do processo aparecem em várias avaliações.",
+    "Há quem diga que, além da competência, encontrou um ser humano incrível."
+  ],
+  "faq": [
+    [
+      "Onde fica o escritório?",
+      "Na Rua Lucídio Lago, 96, sala 412, no Méier, Rio de Janeiro."
+    ],
+    [
+      "Posso começar pelo WhatsApp?",
+      "Sim, pelo (21) 96475-3189."
+    ],
+    [
+      "Vocês garantem o resultado?",
+      "Nenhum advogado pode garantir resultado. O que garantimos é transparência em cada etapa."
+    ]
+  ],
+  "cta_final": "Conte o seu caso <span class=\"leve\">com calma.</span>",
+  "registro": "OAB/RJ (a confirmar)",
+  "registro_rot": "Inscrição",
+  "fotos": {
+    "hero": "1605602517387-ec78b947335e"
+  },
+  "cores": {
+    "fundo": "#EFF2EF",
+    "fundo2": "#DEE4DF",
+    "tinta": "#14201B",
+    "acento": "#2F7D5B",
+    "acento2": "#A9D8BF",
+    "escuro": "#14201B",
+    "sobre": "#EFF2EF"
+  },
+  "wa_texto": "Olá! Vi o site da Cacegy Rodrigues e gostaria de agendar."
+}

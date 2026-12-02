@@ -1,0 +1,155 @@
+{
+  "slug": "carla-danieli-nutricionista",
+  "nome": "Carla Danieli · Nutricionista Esportiva",
+  "nome_curto": "Carla Danieli",
+  "marca_sub": "nutrição esportiva",
+  "bairro": "Santana",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Voluntários da Pátria, 2468 · Santana · São Paulo · SP",
+  "endereco_curto": "R. Voluntários da Pátria, 2468 · Santana",
+  "endereco_ld": {
+    "rua": "Rua Voluntários da Pátria, 2468",
+    "cep": "02401-000"
+  },
+  "whats": "5511947802535",
+  "whats_exib": "(11) 94780-2535",
+  "nota": "5,0",
+  "avaliacoes": 175,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Carla+Danieli+Nutricionista+Esportiva+Santana",
+  "modelo": "bento",
+  "variante": 1,
+  "schema": "MedicalBusiness",
+  "title": "Carla Danieli · Nutricionista Esportiva em Santana, São Paulo",
+  "description": "Nutrição esportiva em Santana, zona norte de SP: plano alimentar alinhado à sua realidade e ao seu esporte. Nota 5,0 com 175 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Nutricionista esportiva · Santana",
+    "titulo": "Plano alimentar<br><span class=\"leve\">na sua realidade.</span>",
+    "sub": "Uma consulta leve, que escuta suas dores e transforma o seu esporte e a sua rotina em um plano possível.",
+    "img": "hero",
+    "alt": "Mulher segurando alimento saudável",
+    "cta": "Agendar consulta"
+  },
+  "marquee": [
+    "Nutrição esportiva",
+    "Plano alimentar",
+    "Sua realidade",
+    "Santana",
+    "Performance",
+    "Escuta"
+  ],
+  "servicos_titulo": "Comer bem para <span class=\"leve\">treinar melhor.</span>",
+  "servicos_sub": "Serviços sugeridos para a prévia, a confirmar com a Carla.",
+  "servicos_nav": "Serviços",
+  "servicos": [
+    {
+      "cat": "Esporte",
+      "nome": "Nutrição para performance",
+      "desc": "Plano ajustado ao seu esporte, ao treino e às competições.",
+      "img": "s1",
+      "alt": "Exercício de fortalecimento com halteres"
+    },
+    {
+      "cat": "Rotina",
+      "nome": "Plano alimentar realista",
+      "desc": "Refeições que cabem no seu dia, sem cortar tudo o que você gosta.",
+      "img": "s2",
+      "alt": "Tigela de salada de legumes"
+    },
+    {
+      "cat": "Objetivo",
+      "nome": "Emagrecimento com treino",
+      "desc": "Perder gordura sem perder rendimento.",
+      "img": "s3",
+      "alt": "Frutas e vegetais variados"
+    },
+    {
+      "cat": "Retorno",
+      "nome": "Acompanhamento próximo",
+      "desc": "Ajustes a cada retorno, com atenção aos detalhes.",
+      "img": "s4",
+      "alt": "Brócolis e vegetais frescos"
+    }
+  ],
+  "passos": [
+    {
+      "t": "Escuta",
+      "d": "Você conta sua rotina, seu esporte e suas dificuldades."
+    },
+    {
+      "t": "Avaliação",
+      "d": "Medidas e objetivos definidos juntos."
+    },
+    {
+      "t": "Plano",
+      "d": "Cardápio alinhado à sua realidade, explicado item por item."
+    },
+    {
+      "t": "Ajustes",
+      "d": "Retornos para evoluir junto com o treino."
+    }
+  ],
+  "manifesto": "As avaliações repetem a mesma coisa: a Carla escuta, entende as necessidades de cada um e monta um plano alinhado à realidade do paciente.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "175",
+      "Avaliações"
+    ],
+    [
+      "Santana",
+      "R. Voluntários da Pátria, 2468"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Ovo com legumes e torradas"
+    }
+  ],
+  "depoimentos": [
+    "Pacientes contam que se sentiram acolhidos e ouvidos desde a primeira consulta.",
+    "O plano alinhado à realidade de cada um é o elogio que mais aparece.",
+    "Atletas destacam que a Carla entende as exigências do esporte que praticam."
+  ],
+  "faq": [
+    [
+      "Onde é o consultório?",
+      "Na Rua Voluntários da Pátria, 2468, em Santana, zona norte de São Paulo."
+    ],
+    [
+      "Como agendar?",
+      "Pelo WhatsApp (11) 94780-2535."
+    ],
+    [
+      "Preciso ser atleta?",
+      "Não. O plano serve para quem treina por saúde, estética ou competição."
+    ]
+  ],
+  "cta_final": "Bora montar <span class=\"leve\">o seu plano?</span>",
+  "registro": "CRN-3 (a confirmar)",
+  "registro_rot": "Registro",
+  "tile_rot": "Consulta",
+  "tile_txt": "Leve, com tempo para ouvir você.",
+  "fotos": {
+    "hero": "1644704170910-a0cdf183649b",
+    "s1": "1586401100295-7a8096fd231a",
+    "s2": "1512621776951-a57141f2eefd",
+    "s3": "1521986329282-0436c1f1e212",
+    "s4": "1572357176061-7c96fd2af22f",
+    "g1": "1482049016688-2d3e1b311543"
+  },
+  "cores": {
+    "fundo": "#FBF4F0",
+    "fundo2": "#F3E3DA",
+    "tinta": "#2A1A14",
+    "acento": "#D2603E",
+    "acento2": "#F6C9B6",
+    "escuro": "#2A1A14",
+    "sobre": "#FBF4F0"
+  },
+  "wa_texto": "Olá! Vi o site da Carla Danieli e gostaria de agendar."
+}

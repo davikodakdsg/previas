@@ -1,0 +1,148 @@
+{
+  "slug": "les-vivee-estetica",
+  "nome": "Clínica Estética Les Vivee",
+  "nome_curto": "Les Vivee",
+  "marca_sub": "estética",
+  "bairro": "Tatuapé",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Padre Estevão Pernet, 718 · Tatuapé · São Paulo · SP",
+  "endereco_curto": "R. Padre Estevão Pernet, 718 · Tatuapé",
+  "endereco_ld": {
+    "rua": "Rua Padre Estevão Pernet, 718",
+    "cep": "03315-000"
+  },
+  "whats": "5511915266708",
+  "whats_exib": "(11) 91526-6708",
+  "nota": "5,0",
+  "avaliacoes": 138,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Clínica+estética+Les+Vivee+Tatuapé",
+  "modelo": "revista",
+  "variante": 1,
+  "schema": "BeautySalon",
+  "title": "Les Vivee · Clínica de Estética no Tatuapé, São Paulo",
+  "description": "Estética facial, spa facial e tratamento capilar no Tatuapé (zona leste de SP). Nota 5,0 no Google com 138 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Clínica de estética · Tatuapé",
+    "titulo": "Les Vivee<br><span class=\"leve\">cuida de você.</span>",
+    "sub": "Spa facial, tratamentos capilares e protocolos de pele feitos por uma equipe que conhece você pelo nome.",
+    "img": "hero",
+    "alt": "Cliente sorrindo ao ver o resultado no espelho",
+    "cta": "Agendar avaliação"
+  },
+  "marquee": [
+    "Spa facial",
+    "Tratamento capilar",
+    "Autoestima",
+    "Tatuapé",
+    "Protocolos de pele",
+    "Equipe acolhedora"
+  ],
+  "servicos_titulo": "Do rosto aos fios, <span class=\"leve\">um plano seu.</span>",
+  "servicos_sub": "Cada tratamento começa com uma avaliação. Os nomes e protocolos abaixo são uma sugestão para a prévia e mudam com a clínica.",
+  "servicos": [
+    {
+      "cat": "Pele",
+      "nome": "Spa facial",
+      "desc": "Limpeza, hidratação e relaxamento numa só sessão, para sair renovada.",
+      "img": "s1",
+      "alt": "Peeling facial em cabine de estética"
+    },
+    {
+      "cat": "Cabelo",
+      "nome": "Tratamento capilar",
+      "desc": "Protocolos para queda e fortalecimento dos fios, com acompanhamento a cada sessão.",
+      "img": "s2",
+      "alt": "Profissional aplicando tratamento no couro cabeludo"
+    },
+    {
+      "cat": "Pele",
+      "nome": "Protocolos faciais",
+      "desc": "Tratamentos com aparelho para textura, manchas e viço, definidos na avaliação.",
+      "img": "s3",
+      "alt": "Tratamento facial com aparelho"
+    },
+    {
+      "cat": "Avançado",
+      "nome": "Enzimas e injetáveis",
+      "desc": "Procedimentos avançados indicados pela responsável técnica depois da consulta.",
+      "img": "s4",
+      "alt": "Profissional aplicando tratamento estético na testa"
+    }
+  ],
+  "manifesto": "Quem passa pela Les Vivee fala primeiro da equipe: recepção carinhosa desde o WhatsApp, atenção em cada etapa e a sensação de sair com a autoestima no lugar.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "138",
+      "Avaliações"
+    ],
+    [
+      "Tatuapé",
+      "R. Padre Estevão Pernet, 718"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Poltrona trançada e mesinha na recepção",
+      "leg": "Recepção",
+      "sub": "Ambiente confortável desde a chegada"
+    },
+    {
+      "img": "g2",
+      "alt": "Prateleira com produtos de cuidado da pele",
+      "leg": "Produtos",
+      "sub": "Linha profissional em cada protocolo"
+    },
+    {
+      "img": "g3",
+      "alt": "Limpeza de pele em cabine",
+      "leg": "Cabines",
+      "sub": "Privacidade para cada atendimento"
+    }
+  ],
+  "depoimentos": [
+    "A equipe é citada em quase todas as avaliações: simpática, atenta e acolhedora.",
+    "Clientes contam que saem renovadas do spa facial e com a autoestima lá em cima.",
+    "O tratamento capilar aparece como destaque para quem sofre com queda de cabelo."
+  ],
+  "faq": [
+    [
+      "Onde fica a clínica?",
+      "Na Rua Padre Estevão Pernet, 718, no Tatuapé, zona leste de São Paulo."
+    ],
+    [
+      "Como agendar?",
+      "Pelo WhatsApp (11) 91526-6708. A equipe responde e encontra o melhor horário."
+    ],
+    [
+      "Preciso de avaliação antes?",
+      "Sim. Todo tratamento começa com uma avaliação para indicar o protocolo certo para você."
+    ]
+  ],
+  "cta_final": "Bora cuidar <span class=\"leve\">de você?</span>",
+  "fotos": {
+    "hero": "1785860817740-c95735ba03b1",
+    "s1": "1713085085470-fba013d67e65",
+    "s2": "1785860333038-5c6dce348544",
+    "s3": "1761718210089-ba3bb5ccb54f",
+    "s4": "1785861485926-93a13556d656",
+    "g1": "1788781537938-e96aea5838d3",
+    "g2": "1687293375398-65aadbb792d1",
+    "g3": "1552693673-1bf958298935"
+  },
+  "cores": {
+    "fundo": "#F7F1EC",
+    "fundo2": "#EFE3D9",
+    "tinta": "#2A1E1A",
+    "acento": "#A85E50",
+    "acento2": "#EBC3B4",
+    "escuro": "#2A1E1A",
+    "sobre": "#F7F1EC"
+  },
+  "wa_texto": "Olá! Vi o site da Les Vivee e gostaria de agendar."
+}

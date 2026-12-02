@@ -1,0 +1,146 @@
+{
+  "slug": "psicologa-claudia-regina",
+  "nome": "Psicóloga Claudia Regina",
+  "nome_curto": "Claudia Regina",
+  "marca_sub": "terapia de casal e família",
+  "bairro": "Tatuapé",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Catiguá, 159, sala 1025 · Tatuapé · São Paulo · SP",
+  "endereco_curto": "R. Catiguá, 159 · Tatuapé",
+  "endereco_ld": {
+    "rua": "Rua Catiguá, 159, sala 1025",
+    "cep": "03065-030"
+  },
+  "whats": "5511997339275",
+  "whats_exib": "(11) 99733-9275",
+  "nota": "5,0",
+  "avaliacoes": 241,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Claudia+Regina+psicóloga+Tatuapé",
+  "modelo": "coluna",
+  "variante": 2,
+  "schema": "Psychologist",
+  "title": "Psicóloga Claudia Regina · Terapia de Casal e Família no Tatuapé",
+  "description": "Terapia de casal, familiar e individual no Tatuapé, São Paulo. Ética, respeito e sigilo. Nota 5,0 no Google com 241 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Terapia de casal e família · Tatuapé",
+    "titulo": "Quando o amor<br><span class=\"leve\">precisa de ajuda.</span>",
+    "sub": "Terapia de casal, familiar e individual, conduzida com ética, respeito e sigilo absoluto.",
+    "img": "hero",
+    "alt": "Casal sentado em sessão de terapia",
+    "cta": "Agendar sessão"
+  },
+  "marquee": [
+    "Terapia de casal",
+    "Terapia familiar",
+    "Individual",
+    "Tatuapé",
+    "Sigilo",
+    "Respeito"
+  ],
+  "servicos_titulo": "Três formas de <span class=\"leve\">cuidar da relação.</span>",
+  "servicos_sub": "Modalidades citadas nas avaliações. Detalhes a confirmar com a Claudia.",
+  "servicos": [
+    {
+      "nome": "Terapia de casal",
+      "desc": "Para atravessar momentos delicados, reaprender a conversar e decidir juntos o próximo passo.",
+      "img": "s1",
+      "alt": "Casal em atendimento"
+    },
+    {
+      "nome": "Terapia familiar",
+      "desc": "Pais, filhos e irmãos falando e sendo ouvidos, com mediação cuidadosa.",
+      "img": "s2",
+      "alt": "Família reunida em sessão"
+    },
+    {
+      "nome": "Terapia individual",
+      "desc": "Um espaço só seu para entender sentimentos e fazer escolhas.",
+      "img": "s3",
+      "alt": "Paciente sentada no sofá do consultório"
+    }
+  ],
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "241",
+      "Avaliações"
+    ],
+    [
+      "10",
+      "Menções a gratidão"
+    ],
+    [
+      "Tatuapé",
+      "R. Catiguá, 159"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Conversa em consultório de psicologia"
+    },
+    {
+      "img": "g2",
+      "alt": "Mulher sentada em sofá do consultório"
+    }
+  ],
+  "passos": [
+    {
+      "t": "Contato",
+      "d": "Uma mensagem para combinar se a sessão será de casal, família ou individual."
+    },
+    {
+      "t": "Primeira sessão",
+      "d": "Todos falam e são ouvidos, com respeito e sem julgamento."
+    },
+    {
+      "t": "Processo",
+      "d": "Encontros regulares para transformar a forma de se relacionar."
+    }
+  ],
+  "manifesto": "241 avaliações falam de gratidão, respeito, carinho e sigilo. Muitos casais chegaram num momento muito delicado e encontraram um caminho.",
+  "depoimentos": [
+    "Casais contam que chegaram num momento delicado e encontraram acolhimento desde o início.",
+    "Ética e respeito absoluto ao sigilo aparecem em muitas avaliações.",
+    "Gratidão é a palavra mais repetida por quem passou pela terapia."
+  ],
+  "faq": [
+    [
+      "Onde é o consultório?",
+      "Na Rua Catiguá, 159, sala 1025, no Tatuapé, zona leste de São Paulo."
+    ],
+    [
+      "Precisamos ir os dois na primeira sessão?",
+      "O ideal é sim, mas dá para começar individualmente. Combine pelo WhatsApp."
+    ],
+    [
+      "Como agendar?",
+      "Pelo WhatsApp (11) 99733-9275."
+    ]
+  ],
+  "cta_final": "Vamos conversar <span class=\"leve\">sobre vocês?</span>",
+  "registro": "CRP 06 (a confirmar)",
+  "registro_rot": "Registro",
+  "fotos": {
+    "hero": "1714976694702-a7d8fb5d56e6",
+    "s1": "1714976694867-bc0e012fab70",
+    "s2": "1714976694714-38e734e20605",
+    "s3": "1714976694525-71eb29a7c500",
+    "g1": "1758273241078-8eec353836be",
+    "g2": "1714976694756-28bf07af3758"
+  },
+  "cores": {
+    "fundo": "#F1F3F5",
+    "fundo2": "#E1E6EB",
+    "tinta": "#17212B",
+    "acento": "#3D6A8E",
+    "acento2": "#BFD6E8",
+    "escuro": "#17212B",
+    "sobre": "#F1F3F5"
+  },
+  "wa_texto": "Olá! Vi o site da Claudia Regina e gostaria de agendar."
+}

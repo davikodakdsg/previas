@@ -1,0 +1,135 @@
+{
+  "slug": "psicologia-petrica",
+  "nome": "Psicologia Petrica",
+  "nome_curto": "Petrica",
+  "marca_sub": "psicologia",
+  "bairro": "Tatuapé",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Maria Eugênia, 73 · Tatuapé · São Paulo · SP",
+  "endereco_curto": "R. Maria Eugênia, 73 · Tatuapé",
+  "endereco_ld": {
+    "rua": "Rua Maria Eugênia, 73",
+    "cep": "03081-030"
+  },
+  "whats": "5511960802544",
+  "whats_exib": "(11) 96080-2544",
+  "nota": "5,0",
+  "avaliacoes": 118,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Psicologia+Petrica+Tatuapé",
+  "modelo": "calmo",
+  "variante": 2,
+  "schema": "Psychologist",
+  "title": "Psicologia Petrica · Psicóloga no Tatuapé, São Paulo",
+  "description": "Psicoterapia no Tatuapé com a Dra. Célia: autoconhecimento, crises e atendimento a adultos e famílias. Nota 5,0 com 118 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Psicologia · Tatuapé · Zona Leste",
+    "titulo": "Resgatar quem<br><span class=\"leve\">você é.</span>",
+    "sub": "Terapia com atenção, empatia e direção, para atravessar crises e se reencontrar.",
+    "img": "hero",
+    "alt": "Retrato de mulher em momento de reflexão",
+    "cta": "Agendar conversa"
+  },
+  "temas_titulo": "Para quem sente que <span class=\"leve\">se perdeu de si.</span>",
+  "temas": [
+    "Crises",
+    "Autoconhecimento",
+    "Ansiedade",
+    "Filhos e família",
+    "Autoestima",
+    "Recomeços",
+    "Tristeza",
+    "Escolhas"
+  ],
+  "marquee": [
+    "Empatia",
+    "Direção",
+    "Autoconhecimento",
+    "Tatuapé",
+    "Atenção",
+    "Confiança"
+  ],
+  "passos": [
+    {
+      "t": "Conversa inicial",
+      "d": "Pelo WhatsApp, para entender o que você procura.",
+      "img": "p1",
+      "alt": "Sessão de terapia em sala acolhedora"
+    },
+    {
+      "t": "Acolhimento",
+      "d": "Primeiras sessões para olhar o momento que você vive.",
+      "img": "p2",
+      "alt": "Atendimento em sofá"
+    },
+    {
+      "t": "Direção",
+      "d": "Ferramentas e caminhos para lidar com as crises e se conhecer.",
+      "img": "p3",
+      "alt": "Duas mulheres conversando em sessão"
+    }
+  ],
+  "manifesto": "Pacientes contam que a Dra. Célia é atenciosa, empática e compreensiva, e que as sessões trazem direção para o autoconhecimento e para as crises.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "118",
+      "Avaliações"
+    ],
+    [
+      "Tatuapé",
+      "R. Maria Eugênia, 73"
+    ]
+  ],
+  "modalidades": [
+    {
+      "t": "Presencial",
+      "d": "Na Rua Maria Eugênia, 73, no Tatuapé."
+    },
+    {
+      "t": "Online",
+      "d": "Sessões por vídeo (a confirmar)."
+    }
+  ],
+  "depoimentos": [
+    "Pacientes contam que a terapia trouxe direção para o autoconhecimento e para as crises.",
+    "Atenção, empatia e compreensão são as palavras mais usadas nas avaliações.",
+    "Há quem diga que a Dra. Célia foi essencial para se reencontrar."
+  ],
+  "faq": [
+    [
+      "Onde é o consultório?",
+      "Na Rua Maria Eugênia, 73, no Tatuapé, zona leste de São Paulo."
+    ],
+    [
+      "Como agendar?",
+      "Pelo WhatsApp (11) 96080-2544."
+    ],
+    [
+      "Atende famílias?",
+      "As avaliações citam o atendimento de filhos. Confirme pelo WhatsApp."
+    ]
+  ],
+  "cta_final": "Vamos conversar? <span class=\"leve\">Sem pressa.</span>",
+  "registro": "CRP 06 (a confirmar)",
+  "registro_rot": "Registro",
+  "fotos": {
+    "hero": "1573495804664-b1c0849525af",
+    "p1": "1714976694895-d38078c1a3c0",
+    "p2": "1714976694127-0baa5e116b11",
+    "p3": "1714976694609-6cf681844f18"
+  },
+  "cores": {
+    "fundo": "#F4F2F7",
+    "fundo2": "#E5E0EE",
+    "tinta": "#211C2C",
+    "acento": "#6A55A3",
+    "acento2": "#D3C9EE",
+    "escuro": "#211C2C",
+    "sobre": "#F4F2F7"
+  },
+  "wa_texto": "Olá! Vi o site da Petrica e gostaria de agendar."
+}

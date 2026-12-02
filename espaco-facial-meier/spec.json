@@ -1,0 +1,148 @@
+{
+  "slug": "espaco-facial-meier",
+  "nome": "Espaço Facial Méier",
+  "nome_curto": "Espaço Facial",
+  "marca_sub": "harmonização",
+  "bairro": "Méier",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Rua Dias da Cruz, 188, loja 101 · Méier · Rio de Janeiro · RJ",
+  "endereco_curto": "R. Dias da Cruz, 188 · Méier",
+  "endereco_ld": {
+    "rua": "Rua Dias da Cruz, 188, loja 101",
+    "cep": ""
+  },
+  "whats": "5521970844528",
+  "whats_exib": "(21) 97084-4528",
+  "nota": "4,9",
+  "avaliacoes": 127,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Espaço+Facial+Méier+Harmonização+Facial",
+  "modelo": "revista",
+  "variante": 2,
+  "schema": "BeautySalon",
+  "title": "Espaço Facial Méier · Harmonização Facial no Méier, Rio de Janeiro",
+  "description": "Harmonização facial e estética avançada no Méier, Rio de Janeiro. Nota 4,9 no Google com 127 avaliações. Agende sua avaliação pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Harmonização facial · Méier · RJ",
+    "titulo": "Seu rosto,<br><span class=\"leve\">em equilíbrio.</span>",
+    "sub": "Harmonização e estética avançada com segurança, do primeiro contato na recepção ao retorno.",
+    "img": "hero",
+    "alt": "Paciente recebendo procedimento de harmonização facial",
+    "cta": "Agendar avaliação"
+  },
+  "marquee": [
+    "Harmonização facial",
+    "Segurança",
+    "Méier",
+    "Fios de sustentação",
+    "Design de sobrancelha",
+    "Laser"
+  ],
+  "servicos_titulo": "Procedimentos com <span class=\"leve\">naturalidade.</span>",
+  "servicos_sub": "Tudo começa com uma avaliação com o doutor. A lista é uma sugestão para a prévia e é confirmada com a clínica.",
+  "servicos": [
+    {
+      "cat": "Rosto",
+      "nome": "Toxina botulínica",
+      "desc": "Suaviza linhas de expressão mantendo a naturalidade do seu rosto.",
+      "img": "s1",
+      "alt": "Aplicação de tratamento estético na testa"
+    },
+    {
+      "cat": "Contorno",
+      "nome": "Fios de sustentação",
+      "desc": "Efeito lifting com fios, indicado depois da avaliação do rosto.",
+      "img": "s2",
+      "alt": "Procedimento de lifting com fios no rosto"
+    },
+    {
+      "cat": "Olhar",
+      "nome": "Design de sobrancelha",
+      "desc": "Desenho personalizado que valoriza o olhar e equilibra o rosto.",
+      "img": "s3",
+      "alt": "Profissional fazendo design de sobrancelha"
+    },
+    {
+      "cat": "Pele",
+      "nome": "Laser e tecnologias",
+      "desc": "Tratamentos com aparelho para pele e pelos, com protocolo definido na consulta.",
+      "img": "s4",
+      "alt": "Procedimento a laser no rosto"
+    }
+  ],
+  "manifesto": "A recepção é o assunto número um das avaliações: atenção desde o WhatsApp, equipe simpática e a segurança de ser atendida por doutores que explicam cada passo.",
+  "dados": [
+    [
+      "4,9",
+      "Nota no Google"
+    ],
+    [
+      "127",
+      "Avaliações"
+    ],
+    [
+      "Méier",
+      "R. Dias da Cruz, 188, loja 101"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Consulta de avaliação com a cliente",
+      "leg": "Avaliação",
+      "sub": "Plano feito para o seu rosto"
+    },
+    {
+      "img": "g2",
+      "alt": "Cliente olhando o resultado no espelho de mão",
+      "leg": "Resultado",
+      "sub": "Natural, do seu jeito"
+    },
+    {
+      "img": "g3",
+      "alt": "Mãos com luvas segurando dermocosmético",
+      "leg": "Cuidado",
+      "sub": "Protocolos com segurança"
+    }
+  ],
+  "depoimentos": [
+    "A recepção é elogiada pelo nome em dezenas de avaliações: atenciosa do começo ao fim.",
+    "Pacientes destacam a segurança de serem atendidas por doutores que explicam tudo.",
+    "Muita gente volta e indica: a equipe é descrita como simpática e cuidadosa."
+  ],
+  "faq": [
+    [
+      "Onde fica o Espaço Facial?",
+      "Na Rua Dias da Cruz, 188, loja 101, no Méier, Rio de Janeiro."
+    ],
+    [
+      "Como marcar a avaliação?",
+      "Pelo WhatsApp (21) 97084-4528. A equipe confirma o horário com você."
+    ],
+    [
+      "O resultado fica natural?",
+      "O plano é feito na avaliação, respeitando o seu rosto. Tire todas as dúvidas com o doutor antes de qualquer procedimento."
+    ]
+  ],
+  "cta_final": "Vamos marcar <span class=\"leve\">sua avaliação?</span>",
+  "fotos": {
+    "hero": "1785861084191-3600dfc2a6d6",
+    "s1": "1785861485926-93a13556d656",
+    "s2": "1761819922656-d1b77eef49c0",
+    "s3": "1785860945533-918a531bcdeb",
+    "s4": "1785861775561-c6db7da314a0",
+    "g1": "1785861001619-b263ebd4e615",
+    "g2": "1785860855601-58107d722164",
+    "g3": "1552256031-811fa8f0a7b1"
+  },
+  "cores": {
+    "fundo": "#F5F1F2",
+    "fundo2": "#EADFE3",
+    "tinta": "#1E1519",
+    "acento": "#7A3E5B",
+    "acento2": "#E5C2D2",
+    "escuro": "#1E1519",
+    "sobre": "#F5F1F2"
+  },
+  "wa_texto": "Olá! Vi o site da Espaço Facial e gostaria de agendar."
+}

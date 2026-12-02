@@ -1,0 +1,148 @@
+{
+  "slug": "nutri-priscila-bastos",
+  "nome": "Nutricionista Priscila Bastos",
+  "nome_curto": "Priscila Bastos",
+  "marca_sub": "nutrição",
+  "bairro": "Santana",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Voluntários da Pátria, 2820 · Santana · São Paulo · SP",
+  "endereco_curto": "R. Voluntários da Pátria, 2820 · Santana",
+  "endereco_ld": {
+    "rua": "Rua Voluntários da Pátria, 2820",
+    "cep": "02402-100"
+  },
+  "whats": "5511988327116",
+  "whats_exib": "(11) 98832-7116",
+  "nota": "5,0",
+  "avaliacoes": 105,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Nutricionista+Priscila+Bastos+Santana",
+  "modelo": "revista",
+  "variante": 1,
+  "schema": "MedicalBusiness",
+  "title": "Nutricionista Priscila Bastos · Nutrição em Santana, São Paulo",
+  "description": "Nutricionista em Santana, zona norte de SP. Dieta e cardápio feitos para os seus objetivos. Nota 5,0 no Google com 105 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Nutricionista · Santana · Zona Norte",
+    "titulo": "Dieta que cabe<br><span class=\"leve\">na sua vida.</span>",
+    "sub": "Cardápio montado para os seus objetivos, explicado sem complicação e ajustado a cada retorno.",
+    "img": "hero",
+    "alt": "Frutas e vegetais variados sobre a mesa",
+    "cta": "Agendar consulta"
+  },
+  "marquee": [
+    "Cardápio sob medida",
+    "Emagrecimento",
+    "Massa magra",
+    "Santana",
+    "Retornos",
+    "Resultado"
+  ],
+  "servicos_titulo": "Um plano para <span class=\"leve\">cada objetivo.</span>",
+  "servicos_sub": "Áreas citadas nas avaliações. Detalhes e valores são confirmados com a Priscila.",
+  "servicos": [
+    {
+      "cat": "Objetivo",
+      "nome": "Emagrecimento",
+      "desc": "Dieta possível de seguir, com resultado que aparece desde as primeiras semanas.",
+      "img": "s1",
+      "alt": "Tigela de salada de legumes"
+    },
+    {
+      "cat": "Objetivo",
+      "nome": "Ganho de massa magra",
+      "desc": "Cardápio para treinar melhor e ganhar massa com saúde.",
+      "img": "s2",
+      "alt": "Ovo com legumes e torradas"
+    },
+    {
+      "cat": "Cardápio",
+      "nome": "Montagem do cardápio",
+      "desc": "Refeições do seu dia a dia, com substituições e lista de compras.",
+      "img": "s3",
+      "alt": "Frutas fatiadas em pratos"
+    },
+    {
+      "cat": "Saúde",
+      "nome": "Acompanhamento",
+      "desc": "Retornos para ajustar a dieta conforme o seu corpo responde.",
+      "img": "s4",
+      "alt": "Salada de frutas em tigelas"
+    }
+  ],
+  "manifesto": "Nas avaliações, a Priscila é descrita como atenciosa, educada e cuidadosa em entender o que cada paciente precisa. Muita gente chegou por indicação e já viu resultado na primeira semana.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "105",
+      "Avaliações"
+    ],
+    [
+      "Santana",
+      "R. Voluntários da Pátria, 2820"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Brócolis e vegetais frescos",
+      "leg": "Comida de verdade",
+      "sub": "Sem dieta impossível"
+    },
+    {
+      "img": "g2",
+      "alt": "Lote de frutas em prato de cerâmica",
+      "leg": "Variedade",
+      "sub": "Substituições para cada refeição"
+    },
+    {
+      "img": "g3",
+      "alt": "Tigela com cereais e frutas",
+      "leg": "Rotina",
+      "sub": "Cardápio que encaixa no seu dia"
+    }
+  ],
+  "depoimentos": [
+    "Pacientes contam que a Priscila explica tudo com calma e tira todas as dúvidas.",
+    "Muitas avaliações falam de resultado rápido, já nas primeiras semanas de dieta.",
+    "Atenção aos objetivos de cada um aparece em quase todas as avaliações."
+  ],
+  "faq": [
+    [
+      "Onde é o consultório?",
+      "Na Rua Voluntários da Pátria, 2820, em Santana, zona norte de São Paulo."
+    ],
+    [
+      "Como agendar?",
+      "Pelo WhatsApp (11) 98832-7116."
+    ],
+    [
+      "Atende online?",
+      "A confirmar com a Priscila."
+    ]
+  ],
+  "cta_final": "Vamos montar <span class=\"leve\">o seu plano?</span>",
+  "fotos": {
+    "hero": "1535914254981-b5012eebbd15",
+    "s1": "1547592180-85f173990554",
+    "s2": "1490645935967-10de6ba17061",
+    "s3": "1490818387583-1baba5e638af",
+    "s4": "1493770348161-369560ae357d",
+    "g1": "1610415946035-bad6fc9f5b8e",
+    "g2": "1467453678174-768ec283a940",
+    "g3": "1511690656952-34342bb7c2f2"
+  },
+  "cores": {
+    "fundo": "#F5F6EE",
+    "fundo2": "#E7EBD6",
+    "tinta": "#1D2414",
+    "acento": "#6B8E23",
+    "acento2": "#D5E6A6",
+    "escuro": "#1D2414",
+    "sobre": "#F5F6EE"
+  },
+  "wa_texto": "Olá! Vi o site da Priscila Bastos e gostaria de agendar."
+}

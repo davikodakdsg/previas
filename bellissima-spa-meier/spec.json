@@ -1,0 +1,153 @@
+{
+  "slug": "bellissima-spa-meier",
+  "nome": "Bellíssima Spa e Estética",
+  "nome_curto": "Bellíssima",
+  "marca_sub": "spa e estética",
+  "bairro": "Méier",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Rua Silva Rabêlo, 57, loja B · Méier · Rio de Janeiro · RJ",
+  "endereco_curto": "R. Silva Rabêlo, 57 · Méier",
+  "endereco_ld": {
+    "rua": "Rua Silva Rabêlo, 57, loja B",
+    "cep": "20735-080"
+  },
+  "whats": "5521988500276",
+  "whats_exib": "(21) 98850-0276",
+  "nota": "4,9",
+  "avaliacoes": 57,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Bellíssima+Spa+e+Estética+Méier",
+  "modelo": "bento",
+  "variante": 2,
+  "schema": "DaySpa",
+  "title": "Bellíssima Spa e Estética · Méier, Rio de Janeiro",
+  "description": "Massagem, limpeza de pele e depilação a laser no Méier (RJ). Nota 4,9 no Google com 57 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Spa e estética · Méier · RJ",
+    "titulo": "Uma pausa<br><span class=\"leve\">só sua.</span>",
+    "sub": "Massagens, limpeza de pele e depilação a laser num espaço organizado e acolhedor, com preço justo.",
+    "img": "hero",
+    "alt": "Máscara facial sendo aplicada em cliente relaxada",
+    "cta": "Agendar horário"
+  },
+  "marquee": [
+    "Massagem",
+    "Limpeza de pele",
+    "Depilação a laser",
+    "Méier",
+    "Drenagem",
+    "Preço justo"
+  ],
+  "servicos_titulo": "Escolha o seu <span class=\"leve\">momento.</span>",
+  "servicos_sub": "Serviços citados nas avaliações. Valores e pacotes a confirmar.",
+  "servicos_nav": "Serviços",
+  "servicos": [
+    {
+      "cat": "Corpo",
+      "nome": "Massagens",
+      "desc": "Relaxante ou terapêutica, para soltar a tensão da semana.",
+      "img": "s1",
+      "alt": "Massagem nas costas"
+    },
+    {
+      "cat": "Rosto",
+      "nome": "Limpeza de pele",
+      "desc": "Pele limpa, hidratada e renovada, com produtos profissionais.",
+      "img": "s2",
+      "alt": "Limpeza de pele em cabine"
+    },
+    {
+      "cat": "Laser",
+      "nome": "Depilação a laser",
+      "desc": "Sessões com resultado de verdade, como contam as clientes.",
+      "img": "s3",
+      "alt": "Depilação a laser no rosto"
+    },
+    {
+      "cat": "Corpo",
+      "nome": "Drenagem linfática",
+      "desc": "Menos inchaço e mais leveza, em sessões avulsas ou pacotes.",
+      "img": "s4",
+      "alt": "Massagem terapêutica"
+    }
+  ],
+  "passos": [
+    {
+      "t": "Chame no WhatsApp",
+      "d": "Diga o que você procura e escolha o horário."
+    },
+    {
+      "t": "Avaliação rápida",
+      "d": "A esteticista entende sua pele e seus objetivos."
+    },
+    {
+      "t": "Seu momento",
+      "d": "Atendimento sem pressa, num espaço organizado."
+    },
+    {
+      "t": "Continuidade",
+      "d": "Pacotes para manter o resultado."
+    }
+  ],
+  "manifesto": "Clientes desde a inauguração falam de atendimento carinhoso, esteticistas ótimas, espaço organizado e preços compatíveis com a qualidade do trabalho.",
+  "dados": [
+    [
+      "4,9",
+      "Nota no Google"
+    ],
+    [
+      "57",
+      "Avaliações"
+    ],
+    [
+      "Méier",
+      "R. Silva Rabêlo, 57, loja B"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Máscara facial relaxante"
+    }
+  ],
+  "depoimentos": [
+    "Clientes contam que só viram resultado de depilação a laser aqui.",
+    "Atendimento carinhoso e preço justo pelo trabalho aparecem em várias avaliações.",
+    "Tem cliente desde a inauguração que segue indicando."
+  ],
+  "faq": [
+    [
+      "Onde fica o espaço?",
+      "Na Rua Silva Rabêlo, 57, loja B, no Méier, Rio de Janeiro."
+    ],
+    [
+      "Como marcar?",
+      "Pelo WhatsApp (21) 98850-0276."
+    ],
+    [
+      "Tem pacotes?",
+      "A confirmar pelo WhatsApp."
+    ]
+  ],
+  "cta_final": "Reserve <span class=\"leve\">o seu momento.</span>",
+  "tile_rot": "Espaço",
+  "tile_txt": "Organizado, limpo e sem pressa.",
+  "fotos": {
+    "hero": "1731514771613-991a02407132",
+    "s1": "1519824145371-296894a0daa9",
+    "s2": "1552693673-1bf958298935",
+    "s3": "1785861775561-c6db7da314a0",
+    "s4": "1706353399656-210cca727a33",
+    "g1": "1647004692483-c5d942fe1137"
+  },
+  "cores": {
+    "fundo": "#F3F4EF",
+    "fundo2": "#E3E7DC",
+    "tinta": "#1F2A22",
+    "acento": "#557A52",
+    "acento2": "#CBDDBF",
+    "escuro": "#1F2A22",
+    "sobre": "#F3F4EF"
+  },
+  "wa_texto": "Olá! Vi o site da Bellíssima e gostaria de agendar."
+}

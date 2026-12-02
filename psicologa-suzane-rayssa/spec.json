@@ -1,0 +1,135 @@
+{
+  "slug": "psicologa-suzane-rayssa",
+  "nome": "Psicóloga Suzane Rayssa",
+  "nome_curto": "Suzane Rayssa",
+  "marca_sub": "psicologia",
+  "bairro": "Tatuapé",
+  "cidade": "São Paulo",
+  "uf": "SP",
+  "endereco": "Rua Catiguá, 159 · Tatuapé · São Paulo · SP",
+  "endereco_curto": "R. Catiguá, 159 · Tatuapé",
+  "endereco_ld": {
+    "rua": "Rua Catiguá, 159",
+    "cep": "03065-030"
+  },
+  "whats": "5511987797093",
+  "whats_exib": "(11) 98779-7093",
+  "nota": "5,0",
+  "avaliacoes": 121,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Psicóloga+Suzane+Rayssa+Tatuapé",
+  "modelo": "calmo",
+  "variante": 1,
+  "schema": "Psychologist",
+  "title": "Psicóloga Suzane Rayssa · Terapia no Tatuapé, São Paulo",
+  "description": "Psicoterapia no Tatuapé, zona leste de SP: escuta acolhedora, ética e humana. Nota 5,0 no Google com 121 avaliações. Agende sua primeira conversa pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Psicóloga · Tatuapé · São Paulo",
+    "titulo": "Um lugar seguro<br><span class=\"leve\">para ser você.</span>",
+    "sub": "Terapia com escuta qualificada, sensibilidade e ética, para você se entender e se sentir mais leve.",
+    "img": "hero",
+    "alt": "Mulher sentada em poltrona em ambiente acolhedor",
+    "cta": "Agendar primeira conversa"
+  },
+  "temas_titulo": "Você não precisa <span class=\"leve\">passar por isso só.</span>",
+  "temas": [
+    "Ansiedade",
+    "Autoconhecimento",
+    "Medos",
+    "Autoestima",
+    "Relacionamentos",
+    "Luto",
+    "Mudanças de vida",
+    "Estresse"
+  ],
+  "marquee": [
+    "Acolhimento",
+    "Ética",
+    "Escuta",
+    "Tatuapé",
+    "Autoconhecimento",
+    "Confiança"
+  ],
+  "passos": [
+    {
+      "t": "Primeiro contato",
+      "d": "Uma mensagem no WhatsApp para combinar horário e tirar dúvidas.",
+      "img": "p1",
+      "alt": "Terapeuta conversando com a paciente"
+    },
+    {
+      "t": "Primeira sessão",
+      "d": "Você fala no seu tempo. A gente entende o que te trouxe até aqui.",
+      "img": "p2",
+      "alt": "Paciente sentada no sofá do consultório"
+    },
+    {
+      "t": "Processo",
+      "d": "Encontros semanais para construir mudanças que fazem sentido para você.",
+      "img": "p3",
+      "alt": "Terapeuta ouvindo o paciente"
+    }
+  ],
+  "manifesto": "Quem faz terapia com a Suzane fala de uma profissional humana, acolhedora e ética, com uma sensibilidade que faz a gente se sentir à vontade para falar.",
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "121",
+      "Avaliações"
+    ],
+    [
+      "Tatuapé",
+      "R. Catiguá, 159"
+    ]
+  ],
+  "modalidades": [
+    {
+      "t": "Presencial",
+      "d": "No consultório da Rua Catiguá, 159, no Tatuapé."
+    },
+    {
+      "t": "Online",
+      "d": "Sessões por vídeo, de onde você estiver (a confirmar)."
+    }
+  ],
+  "depoimentos": [
+    "Pacientes descrevem a Suzane como humana, acolhedora e ética.",
+    "A escuta qualificada e a empatia aparecem em muitas avaliações.",
+    "Quem faz terapia com ela conta que se sente à vontade para falar de tudo."
+  ],
+  "faq": [
+    [
+      "Onde é o consultório?",
+      "Na Rua Catiguá, 159, no Tatuapé, zona leste de São Paulo."
+    ],
+    [
+      "Como marcar a primeira sessão?",
+      "Pelo WhatsApp (11) 98779-7093."
+    ],
+    [
+      "O que falo na primeira sessão?",
+      "O que você quiser. A primeira conversa serve para nos conhecermos, sem pressão."
+    ]
+  ],
+  "cta_final": "Dê o primeiro <span class=\"leve\">passo hoje.</span>",
+  "registro": "CRP 06 (a confirmar)",
+  "registro_rot": "Registro",
+  "fotos": {
+    "hero": "1642086618509-a0364a4bed76",
+    "p1": "1758273240403-052b3c99f636",
+    "p2": "1714976694810-85add1a29c96",
+    "p3": "1758273241086-f3585ef8c2f8"
+  },
+  "cores": {
+    "fundo": "#F6F2EE",
+    "fundo2": "#ECE3DA",
+    "tinta": "#2B2420",
+    "acento": "#94573F",
+    "acento2": "#EBC9B8",
+    "escuro": "#2B2420",
+    "sobre": "#F6F2EE"
+  },
+  "wa_texto": "Olá! Vi o site da Suzane Rayssa e gostaria de agendar."
+}

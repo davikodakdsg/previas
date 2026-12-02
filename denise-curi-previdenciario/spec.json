@@ -1,0 +1,135 @@
+{
+  "slug": "denise-curi-previdenciario",
+  "nome": "Dra. Denise Curi · Advocacia Previdenciária",
+  "nome_curto": "Denise Curi",
+  "marca_sub": "previdenciário",
+  "bairro": "Méier",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Rua Lucídio Lago, 91, sala 303 · Méier · Rio de Janeiro · RJ",
+  "endereco_curto": "R. Lucídio Lago, 91 · Méier",
+  "endereco_ld": {
+    "rua": "Rua Lucídio Lago, 91, sala 303",
+    "cep": "20780-020"
+  },
+  "whats": "5521976763223",
+  "whats_exib": "(21) 97676-3223",
+  "nota": "4,9",
+  "avaliacoes": 56,
+  "maps": "https://www.google.com/maps/search/?api=1&query=Dra.+Denise+Curi+Advocacia+Previdenciária+Méier",
+  "modelo": "calmo",
+  "variante": 1,
+  "schema": "LegalService",
+  "title": "Dra. Denise Curi · Advogada Previdenciária no Méier, Rio de Janeiro",
+  "description": "Advocacia previdenciária humanizada no Méier (RJ): aposentadoria, auxílio-doença e BPC, com atendimento também por telefone. Nota 4,9 com 56 avaliações.",
+  "hero": {
+    "rotulo": "Advocacia previdenciária · Méier · RJ",
+    "titulo": "O seu INSS<br><span class=\"leve\">explicado com calma.</span>",
+    "sub": "Advocacia previdenciária humanizada: cada dúvida respondida, mesmo se você não puder vir ao escritório.",
+    "img": "hero",
+    "alt": "Pessoa digitando no notebook em escritório",
+    "cta": "Tirar minha dúvida"
+  },
+  "temas_titulo": "Quando o INSS <span class=\"leve\">trava a sua vida.</span>",
+  "temas": [
+    "Aposentadoria",
+    "Revisão de benefício",
+    "Auxílio-doença",
+    "BPC/LOAS",
+    "Pensão por morte",
+    "Benefício negado",
+    "Planejamento",
+    "Tempo de contribuição"
+  ],
+  "marquee": [
+    "Previdenciário",
+    "INSS",
+    "Aposentadoria",
+    "Méier",
+    "Humanizado",
+    "Honestidade"
+  ],
+  "passos": [
+    {
+      "t": "Contato",
+      "d": "Por WhatsApp ou telefone, mesmo sem vir ao escritório.",
+      "img": "p1",
+      "alt": "Reunião em escritório"
+    },
+    {
+      "t": "Análise do CNIS",
+      "d": "Seu histórico de contribuições conferido item por item.",
+      "img": "p2",
+      "alt": "Livros jurídicos na prateleira"
+    },
+    {
+      "t": "Pedido ou ação",
+      "d": "O caminho certo, explicado antes, sem promessa vazia.",
+      "img": "p3",
+      "alt": "Sala de reuniões do escritório"
+    }
+  ],
+  "manifesto": "Clientes contam que a Dra. Denise explica tudo certinho, responde as dúvidas com paciência e atende com honestidade, até quem nunca foi ao escritório.",
+  "dados": [
+    [
+      "4,9",
+      "Nota no Google"
+    ],
+    [
+      "56",
+      "Avaliações"
+    ],
+    [
+      "Méier",
+      "R. Lucídio Lago, 91, sala 303"
+    ]
+  ],
+  "modalidades": [
+    {
+      "t": "No escritório",
+      "d": "Rua Lucídio Lago, 91, sala 303, no Méier."
+    },
+    {
+      "t": "A distância",
+      "d": "Por telefone e WhatsApp, do começo ao fim, como contam as avaliações."
+    }
+  ],
+  "depoimentos": [
+    "Clientes contam que a Dra. Denise explica tudo com clareza e tira todas as dúvidas.",
+    "Há quem tenha resolvido tudo por telefone, sem precisar ir ao escritório.",
+    "Honestidade e competência aparecem em muitas avaliações."
+  ],
+  "faq": [
+    [
+      "Onde fica o escritório?",
+      "Na Rua Lucídio Lago, 91, sala 303, no Méier, Rio de Janeiro."
+    ],
+    [
+      "Preciso ir até o escritório?",
+      "Não necessariamente. O atendimento pode ser todo por telefone e WhatsApp."
+    ],
+    [
+      "O INSS negou meu benefício. E agora?",
+      "Dá para recorrer ou entrar com ação. Mande a carta de indeferimento pelo WhatsApp para análise."
+    ]
+  ],
+  "cta_final": "Mande sua dúvida <span class=\"leve\">sobre o INSS.</span>",
+  "registro": "OAB/RJ (a confirmar)",
+  "registro_rot": "Inscrição",
+  "fotos": {
+    "hero": "1749648329134-75ed14f7dae5",
+    "p1": "1568992687947-868a62a9f521",
+    "p2": "1479142506502-19b3a3b7ff33",
+    "p3": "1755551636128-2385f552d7ec"
+  },
+  "cores": {
+    "fundo": "#F0F4F3",
+    "fundo2": "#DDE7E5",
+    "tinta": "#0E2A2E",
+    "acento": "#23766E",
+    "acento2": "#9FD9D0",
+    "escuro": "#0E2A2E",
+    "sobre": "#F0F4F3"
+  },
+  "wa_texto": "Olá! Vi o site da Denise Curi e gostaria de agendar."
+}

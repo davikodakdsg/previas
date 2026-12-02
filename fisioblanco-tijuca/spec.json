@@ -1,0 +1,153 @@
+{
+  "slug": "fisioblanco-tijuca",
+  "nome": "FisioBlanco",
+  "nome_curto": "FisioBlanco",
+  "marca_sub": "fisioterapia e pilates",
+  "bairro": "Tijuca",
+  "cidade": "Rio de Janeiro",
+  "uf": "RJ",
+  "endereco": "Praça Saenz Peña, 33, sala 302 · Tijuca · Rio de Janeiro · RJ",
+  "endereco_curto": "Pç. Saenz Peña, 33 · Tijuca",
+  "endereco_ld": {
+    "rua": "Praça Saenz Peña, 33, sala 302",
+    "cep": "20520-090"
+  },
+  "whats": "5521997089106",
+  "whats_exib": "(21) 99708-9106",
+  "nota": "5,0",
+  "avaliacoes": 332,
+  "maps": "https://www.google.com/maps/search/?api=1&query=FisioBlanco+Tijuca",
+  "modelo": "coluna",
+  "variante": 2,
+  "schema": "Physiotherapy",
+  "title": "FisioBlanco · Pilates, Fisioterapia e Acupuntura na Saenz Peña, Tijuca",
+  "description": "Pilates, fisioterapia, massagem e acupuntura na Praça Saenz Peña, Tijuca (RJ). Nota 5,0 no Google com 332 avaliações. Agende pelo WhatsApp.",
+  "hero": {
+    "rotulo": "Pilates e fisioterapia · Saenz Peña",
+    "titulo": "Corpo em movimento,<br><span class=\"leve\">mente em paz.</span>",
+    "sub": "Aulas de pilates, fisioterapia, massagem e acupuntura num estúdio limpo, com som zen e equipamentos completos.",
+    "img": "hero",
+    "alt": "Aluna fazendo exercício na bola de pilates",
+    "cta": "Agendar aula experimental"
+  },
+  "marquee": [
+    "Pilates",
+    "Fisioterapia",
+    "Massagem",
+    "Acupuntura",
+    "Saenz Peña",
+    "Estúdio zen"
+  ],
+  "servicos_titulo": "Quatro jeitos de <span class=\"leve\">cuidar do corpo.</span>",
+  "servicos_sub": "Serviços citados nas avaliações. Horários e planos a confirmar.",
+  "servicos": [
+    {
+      "nome": "Pilates",
+      "desc": "Aulas com instrutoras atenciosas, para força, postura e flexibilidade.",
+      "img": "s1",
+      "alt": "Exercício com faixa elástica"
+    },
+    {
+      "nome": "Fisioterapia",
+      "desc": "Tratamento de dores e lesões com a Dra. Patrícia Blanco e equipe.",
+      "img": "s2",
+      "alt": "Fisioterapeuta orientando exercício"
+    },
+    {
+      "nome": "Massagem",
+      "desc": "Relaxante ou terapêutica, para soltar o corpo depois da semana.",
+      "img": "s3",
+      "alt": "Massagem nas costas"
+    },
+    {
+      "nome": "Acupuntura",
+      "desc": "Sessões semanais para dor e equilíbrio, como contam os pacientes.",
+      "img": "s4",
+      "alt": "Mãos do terapeuta em atendimento"
+    }
+  ],
+  "dados": [
+    [
+      "5,0",
+      "Nota no Google"
+    ],
+    [
+      "332",
+      "Avaliações"
+    ],
+    [
+      "24",
+      "Elogios ao pilates"
+    ],
+    [
+      "Tijuca",
+      "Pç. Saenz Peña, 33"
+    ]
+  ],
+  "galeria": [
+    {
+      "img": "g1",
+      "alt": "Exercício de fortalecimento com halteres"
+    },
+    {
+      "img": "g2",
+      "alt": "Ajuste de quiropraxia"
+    }
+  ],
+  "passos": [
+    {
+      "t": "Aula experimental",
+      "d": "Conheça o estúdio e a instrutora antes de decidir."
+    },
+    {
+      "t": "Avaliação",
+      "d": "Postura, dores e objetivos para montar o seu plano."
+    },
+    {
+      "t": "Rotina",
+      "d": "Aulas e sessões no horário que cabe na sua semana."
+    }
+  ],
+  "manifesto": "332 avaliações descrevem um estúdio sempre limpo, com som ambiente zen, ótimas instalações e professoras atenciosas. É o tipo de lugar que dá vontade de voltar.",
+  "depoimentos": [
+    "Alunos elogiam a limpeza, o som ambiente zen e as instalações do estúdio.",
+    "As aulas de pilates e as instrutoras aparecem em dezenas de avaliações.",
+    "Pacientes de acupuntura e fisioterapia destacam a competência técnica e humana da Dra. Patrícia."
+  ],
+  "faq": [
+    [
+      "Onde fica o estúdio?",
+      "Na Praça Saenz Peña, 33, sala 302, na Tijuca, Rio de Janeiro."
+    ],
+    [
+      "Tem aula experimental?",
+      "A confirmar pelo WhatsApp (21) 99708-9106."
+    ],
+    [
+      "Preciso ter experiência no pilates?",
+      "Não. As aulas se adaptam ao seu nível."
+    ]
+  ],
+  "cta_final": "Venha conhecer <span class=\"leve\">o estúdio.</span>",
+  "registro": "CREFITO-2 (a confirmar)",
+  "registro_rot": "Responsável técnica",
+  "fotos": {
+    "hero": "1522898467493-49726bf28798",
+    "s1": "1645005513713-9e2b92a687d3",
+    "s2": "1645005513751-e22717a66ae6",
+    "s3": "1519823551278-64ac92734fb1",
+    "s4": "1648638810948-f3bf2cccdde9",
+    "g1": "1586401100295-7a8096fd231a",
+    "g2": "1768507423533-b87b62769758"
+  },
+  "cores": {
+    "fundo": "#FBF6EE",
+    "fundo2": "#F2E6D2",
+    "tinta": "#2A2010",
+    "acento": "#C9761E",
+    "acento2": "#F3D2A2",
+    "escuro": "#2A2010",
+    "sobre": "#FBF6EE"
+  },
+  "wa_texto": "Olá! Vi o site da FisioBlanco e gostaria de agendar."
+}
